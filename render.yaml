@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: nodejs-graphql-server-hono
+    env: node
+    plan: free
+    buildCommand: |
+      npm install
+      npm run build
+    startCommand: npm start
